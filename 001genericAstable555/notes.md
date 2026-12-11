@@ -138,3 +138,25 @@ T_{off} = R_2 C \ln(2)
 $$
 
 Which is kinda asymmetric
+
+But using this configuration, let's say that we want a constant frequency. That is to say, we want:
+
+$$
+T = T_{on} + T_{off}
+$$
+
+Where $T$ is some constant.
+
+This means that we want:
+
+$$
+T = \ln 2 ((R_1 + R_2) C + R_2 C)
+$$
+
+$$
+T = \ln 2 C (R_1 + 2 R_2)
+$$
+
+To remain constant.
+
+I'm not completely sure how you could preserve this relationship. A simple potentiometer makes $R_1 + R_2$ constant, but for this, the only way I can think of is to have a potentiometer whose knob is attached to the control potentiometer, to get another $R_2$ path.
